@@ -1,0 +1,135 @@
+.tab{
+    width: 700px;
+    height: 500px;
+    margin: auto;
+    display: grid;
+    grid-template-areas: "cabezera cabezera"
+                         "nombre nombre"
+                         "izq der"
+                         "pie pie";
+}
+.cabtab{
+    background-color: rgb(255, 0, 0);
+    grid-area: cabezera;
+    width: 100%;
+    height: 50px;
+}
+
+.nomtab{
+    background-color: blue;
+    grid-area: nombre;
+    width: 100%;
+    height: 50px;
+}
+.izq{
+    background-color: rgb(0, 255, 0);
+    grid-area: izq;
+    width: 100%;
+    height: 400px;
+}
+.der{
+    background-color: rgb(0, 225, 255);
+    grid-area: der;
+        width: 100%;
+    height: 400px;
+}
+.pietab{
+    background-color: rgb(78, 123, 124);
+    grid-area: pie;
+    width: 100%;
+    height: 50px;
+}
+.contenedor{
+    width:10px;
+    height:10px;
+    background-color: white;
+    border-radius: 50%;
+    border-color: black;
+    border-style: solid;
+    position: absolute;
+}
+.cabeza{
+    width:10px;
+    height:10px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 10%;
+    left: 29%;
+
+}
+.puntas1{
+    width:10px;
+    height:10px;
+    background-color: orange;
+    position: absolute;
+    border-radius: 100%;
+    border-color: black;
+    border-style: solid;
+    left: 10%;
+    z-index: 1;
+}
+.puntas2{
+    width:10px;
+    height:10px;
+    background-color: orange;
+    position: absolute;
+    border-radius: 100%;
+    border-color: black;
+    border-style: solid;
+    left: 54%;
+    z-index: 1;
+}
+.palos1{
+    background-color: yellow;
+    width:10px;
+    height:10px;
+    border-color: black;
+    border-style: solid;
+    top: 19%;
+    position: absolute;
+    left: 24.7%;
+}
+.palos2{
+    background-color: yellow;
+    width:10px;
+    height:10px;
+    border-color: black;
+    border-style: solid;
+    top: 19%;
+    position: absolute;
+    left: 68%;
+}
+.contenedor2{
+    width:10px;
+    height:10px;
+    background-color: white;
+    border-radius: 50%;
+    border-color: black;
+    border-style: solid;
+    position: absolute;
+    left: 50%;
+
+}
+.cara{
+    background-color: yellow;
+    width:10px;
+    height:10px;
+    border-radius: 59%;
+    position: absolute;
+    left: 20%;
+    top: 30%;
+    border-color: black;
+    border-style: solid;
+}
+.osico{
+  
+    background-color: rgb(165, 89, 3);
+    width:10px;
+    height:10px;
+    border-radius: 59%;
+    position: absolute;
+    left: 16%;
+    top: 46%;
+    border-color: black;
+    border-style: solid;
+}
